@@ -1,0 +1,5 @@
+bootstrap.servers=YOUR_BOOTSTRAP_SERVER
+security.protocol=SASL_SSL
+sasl.mechanism=PLAIN
+sasl.username=YOUR_KAFKA_API_KEY
+sasl.password=YOUR_KAFKA_API_SECRET
