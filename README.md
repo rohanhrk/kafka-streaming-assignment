@@ -448,7 +448,7 @@ Maximum allowed time between `poll()` calls before the consumer is considered un
 - The session start/stop join uses a 3-hour window.
 - Some session starts are intentionally unmatched.
 - City aggregation uses a 1-hour tumbling window.
-- Station aggregation uses a 30-minute hopping window with a 5-minute advance.
+- Station aggregation uses a 1-hour hopping window with a 15-minute advance.
 - Billing consumers use the same consumer group.
 - Manual offset commits are used after processing.
 - Confluent Cloud manages Kafka replication.
